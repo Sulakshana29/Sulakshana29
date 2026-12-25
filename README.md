@@ -29,7 +29,7 @@ Passionate about building secure, resilient architectures, automating least-priv
 - **[Ninnadaya Media Competition Portal](https://github.com/Sulakshana29/ninnadaya)**  
   Production-grade web portal delivered for an inter-school media competition. Handles end-to-end contestant registration, asset submissions, and role-based access control (RBAC).  
   *Stack: Next.js, TypeScript, Tailwind CSS, Supabase (PostgreSQL, Auth, Storage), Vercel*  
-  👉 **[Live Portal](https://ninnadaya.vercel.app)**
+  👉 **[Live Portal](https://ninnadaya-26.vercel.app/)**
 
 - **[Cloud Policy Guard](https://github.com/Sulakshana29/cloud-policy-guard)**  
   Security CLI tool written in Python that parses Terraform execution plans to detect and block over-permissive IAM policies before deployment.  
