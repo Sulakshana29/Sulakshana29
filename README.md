@@ -15,7 +15,7 @@ Passionate about building secure, resilient architectures, automating least-priv
 
 ---
 
-## 🌟 Flagship Projects
+## 🌟 Featured Projects
 
 - **[Deal Aggregator](https://github.com/Sulakshana29/Deal_Aggregator)**  
   Cloud-native 3-tier architecture with Docker and Kubernetes (KinD). Features automated CI/CD via GitHub Actions, Trivy vulnerability scanning, and real-time observability using Prometheus and Grafana.  
